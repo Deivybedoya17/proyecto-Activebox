@@ -1,0 +1,762 @@
+@import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    padding: 0;
+    margin: 0;
+}
+
+body{
+    padding: 0;
+    margin: 0;
+    font-family: "Raleway", sans-serif;;
+}
+
+.contenedor1{
+    font-family: "Open Sans", sans-serif;
+    background: 
+    linear-gradient(rgba(51,50,79,0.5), rgba(51,50,79,0.5)), 
+    url(images/images/Layer_34.webp) center/cover no-repeat;
+    padding: 0 9%;
+    height: 100vh;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    height: 12vh;
+    align-items: center;
+    border-bottom: 1px solid white;
+}
+
+
+header a {
+    text-decoration: none;
+    color: white;
+    padding: 10px 20px;
+    font-size: 13px;
+}
+
+.contenedor2{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    color: white;
+    height: 88vh;
+}
+
+.contenedor2 h1{
+    font-size: 40px;
+    padding-bottom: 14px;
+}
+
+.contenedor2 p{
+    width: 50%;
+    line-height: 1.3;
+    padding-bottom: 25px; 
+    text-align: center; 
+}
+
+.contenedor2 button{
+    padding: 12px 30px;
+    font-size: 10px;
+    background-color: #e94547;
+    color: white;
+    border: none;
+    transition:  transform 0.3s ease-in-out;;
+}
+
+.contenedor2 button:hover{
+    transform: translateY(5px);
+}
+
+.seccion1{
+    padding: 9% 9%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    grid-template-areas: 
+                "EASY RESPONSIVE MODERN"
+                "CLEAN READY DOWNLOAD";
+    gap: 40px 60px; 
+    text-align: center;
+}
+
+.EASY { grid-area: EASY; }
+.RESPONSIVE { grid-area: RESPONSIVE; }
+.MODERN { grid-area: MODERN; }
+.CLEAN { grid-area: CLEAN; }
+.READY { grid-area: READY; }
+.DOWNLOAD { grid-area: DOWNLOAD; }
+
+.seccion1 img{
+    padding-bottom: 17px;
+}
+
+.seccion1 h3{
+    font-size: 15px;
+    padding-bottom: 17px;
+}
+
+.galeria{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* 4 columnas */
+    grid-template-rows: repeat(2, 1fr);   /* 2 filas */
+    gap: 2px;
+    grid-template-areas: 
+    "imagen1 imagen2 imagen3 imagen4"
+    "imagen5 imagen6 imagen7 imagen8";
+    height: 100vh;
+}
+
+.galeria > div {
+    position: relative; /* para que el overlay se ubique dentro de cada imagen */
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    overflow: hidden;
+}
+
+.imagen1{
+    grid-area: imagen1;
+    background-image: url(images/images/photo-piasaje1.avif);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.imagen2{
+    grid-area: imagen2;
+    background: url(images/images/photo-1444526288091-13feffd062e3.avif);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.imagen3{
+    grid-area: imagen3;
+    background: url(images/images/photo-1755376498823-8ce2e3e7e16d.avif);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.imagen4{
+    grid-area: imagen4;
+    background: url(images/images/photo-1756814879165-d2eb1606c3c0.avif);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.imagen5{
+    grid-area: imagen5;
+    background: url(images/images/photo-1757137911040-c9d81879b212.avif);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.imagen6{
+    grid-area: imagen6;
+    background: url(images/images/premium_photo-1673169751409-4bae7648b868.avif);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.imagen7{
+    grid-area: imagen7;
+    background: url(images/images/premium_photo-1757100707953-2879261f80e1.avif);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.imagen8{
+    grid-area: imagen8;
+    background: url(images/images/premium_photo.avif);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(220, 20, 60, 0.6); /* rojo semitransparente */
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    opacity: 0; /* oculto por defecto */
+    transition: opacity 0.4s ease;
+    text-align: center;
+    cursor: pointer;
+}
+
+.galeria > div:hover .overlay {
+    opacity: 1;
+}
+
+/* SECCIONTERCERA */
+
+.Equipo {
+    padding: 9% 9%;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* 4 columnas iguales */
+    gap: 20px;
+}
+
+.tarjecta {
+    background: white;
+    background-size: cover;
+    background-repeat: no-repeat;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: left;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    /* border: 1px solid black; */
+}
+
+.tarjecta > img{
+    width: 100%;
+    
+}
+
+.tarjecta h3{
+    font-size: 25px;
+    padding: 7px 0;
+}
+
+.tarjecta h5{
+    color: rgba(237, 128, 132);
+    padding-bottom: 5px;
+}
+
+.tarjecta p{
+    padding-top: 10px;
+}
+
+
+.redes{
+    width: 100%;
+    /* background-color: black; */
+}
+.redes img{
+    width: 22px; 
+    height: 22px; 
+    margin: 10px 5px;
+    cursor: pointer;
+    transition: transform 0.3s;
+    padding: 9px;
+    border: 1px solid rgba(249, 248, 249);
+}
+
+.seccion4{
+    display: grid;
+    grid-template-columns: repeat(2, 50%);
+}
+
+.izquierda{
+    background: url(images/images/Layer\ 19.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 69vh;
+}
+
+.derecha{
+    background-color: #533549;
+    font-family: 'Cardo', serif;
+    font-style: italic;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    padding: 40px;
+    position: relative;
+    padding-right: 25%;
+}
+
+ .derecha h2 {
+    font-size: 28px;
+    line-height: 1.4;
+    margin-bottom: 20px;
+    text-align: left;
+    max-width: 80%;
+}
+
+.derecha p{
+   font-family: "Open Sans", sans-serif;
+   text-align: left;
+   padding-right: 16%;
+}
+
+.puntos {
+    display: flex;
+    gap: 10px;
+    margin: 28px 0;
+}
+        
+
+.punto {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 0.4);
+    }
+
+.punto.activo {
+    background-color: white;
+    cursor: pointer;
+}
+
+.seccion5{
+    padding: 9% 9%;;
+}
+
+.Descarga{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.Descarga h3{
+    font-size: 2.2rem;
+    margin-bottom: 15px;
+    color: rgba(171, 171, 171);
+}
+
+.Descarga h5{
+    margin-bottom: 40px;
+}
+
+.Descarga button{
+    padding: 20px 80px;
+    background-color: rgba(232, 68, 70);
+    color: white;
+    font-size: 15px;
+    border: none;
+}
+
+/* SECCIONSEXTA */
+
+.seccion6{
+    background-color: rgba(58, 62, 99);
+    padding: 7% 9%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+
+}
+
+.seccion6-inicio{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+.seccion6 h3{
+    padding-bottom: 10px;
+}
+
+.seccion6 p{
+    color: gray;
+}
+.seccion6-media{
+    display: flex;
+    flex-direction: column; /* título arriba, redes abajo */
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+.seccion6-redes{
+    display: flex; /* imágenes en fila */
+    gap: 10px;     /* espacio entre iconos */
+}
+.seccion6 img{
+    width: 22px; 
+    height: 22px;
+    padding: 10px;
+    border: 1px solid white;
+}
+
+footer{
+    background-color: rgb(64, 69, 116);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: gray;
+    height: 10vh;
+}
+
+footer span{
+    color: white;
+}
+
+@media (max-width: 1279px){
+
+    header a{
+        padding: 10px 15px;
+    }
+
+    .galeria{
+        height: 80vh;
+    }
+
+    .tarjecta h3 {
+    font-size: 19px;
+    
+    }
+    .tarjecta h5 {
+    font-size: 10px;
+    }
+
+    .tarjecta p {
+    font-size: 10px;
+    }
+
+    .redes img {
+    width: 20px;
+    height: 20px;
+    margin: 0;
+    }
+
+    .izquierda{  
+    height: auto; 
+    /* background-position-x: -200px; */
+    }
+
+    .derecha{
+        padding: 33px 0;
+        padding-right: 0;
+    }
+
+    .derecha h2 {
+    font-size: 22px;
+    line-height: 1.4;
+    margin-bottom: 20px;
+    text-align: left;
+    max-width: 68%;
+    }
+
+    .derecha p {
+    text-align: center;
+    padding-right: 4%;
+    font-size: 10px;
+    }
+
+    .punto {
+    width: 8px;
+    height: 8px;
+    }
+
+    .Descarga h3 {
+    font-size: 2.0rem;
+    margin-bottom: 15px;
+    }
+
+    .Descarga h5 {
+    margin-bottom: 29px;
+    }
+
+    .Descarga button {
+    padding: 18px 80px;
+    font-size: 13px;
+    }
+
+    .seccion6  p{
+        font-size: 10px;
+    }
+
+    footer{
+        font-size: 0.7rem;
+    }
+}
+
+@media(max-width: 920px){
+    header a {
+        padding: 10px 11px;
+        font-size: 12px;
+    }
+
+    .contenedor2 h1 {
+        font-size: 37px;
+        padding-bottom: 14px;
+    }
+
+    .contenedor2 p {
+        width: 80%;
+    }
+
+    .seccion1 h3{
+        font-size: 13px;
+    }
+    .seccion1 p{
+        font-size: 13px;
+    }
+
+    .tarjecta h3 {
+        font-size: 15px;
+    }
+
+    .tarjecta p {
+        font-size: 9px;
+    }
+
+    .tarjecta h5 {
+        font-size: 9px;
+    }
+
+    .redes img {
+        width: 15px;
+        height: 15px;
+        margin: 0;
+    }
+
+    .derecha {
+        padding: 0;
+        padding-right: 0;
+    }
+
+    .derecha h2 {
+        font-size: 19px;
+        margin-top: 19px;
+    }
+
+    .puntos {
+    margin: 19px 0;
+    }
+
+    .Descarga h3 {
+        font-size: 1.5rem;
+    }
+
+    .seccion6 img {
+    width: 17px;
+    height: 17px;
+    }
+}
+
+@media(max-width: 768px){
+    .contenedor1 img{
+        width: 31%;
+    }
+
+    header {
+        display: flex;
+        flex-direction: column;
+        padding-top: 16px;
+    }
+    header nav{
+        padding-bottom: 12px;
+    }
+    header a {
+        padding: 12px 11px;
+        font-size: 10px;
+    }
+
+    .contenedor2 h1 {
+        font-size: 29px;
+        padding-bottom: 12px;
+    }
+
+    .contenedor2 p {
+        font-size: 13px;
+    }
+
+    .seccion1 h3 {
+        font-size: 11px;
+    }
+    .seccion1 p {
+        font-size: 8px;
+    }
+
+    .seccion1 img {
+        padding-bottom: 17px;
+        width: 40%;
+        height: 39%;
+    }
+
+    .galeria {
+        height: 50vh;
+    }
+
+    .overlay h3{
+        font-size: 13px
+    }
+
+    .overlay p{
+        font-size: 10px;
+    }
+
+    .Equipo {
+        gap: 16px;
+    }
+
+    .tarjecta{
+        padding: 0;
+    }
+
+    .tarjecta h3 {
+        font-size: 11px;
+    }
+
+    .tarjecta h5 {
+        font-size: 7px;
+    }
+
+    .tarjecta p {
+        font-size: 8px;
+    }
+
+    .redes img {
+        width: 11px;
+        height: 11px;
+        margin: 0;
+        padding: 6px;
+    }
+
+    .derecha h2 {
+        font-size: 13px;
+        margin-top: 19px;
+    }
+
+    .derecha p {
+        font-size: 7px;
+    }
+
+    .puntos{
+        margin: 15px 0;
+    }
+
+    .punto {
+        width: 6px;
+        height: 6px;
+    }
+
+    .Descarga h3 {
+        font-size: 1.0rem;
+    }
+
+    .Descarga h5 {
+        font-size: 10px;
+    }
+
+    .Descarga button {
+        padding: 13px 61px;
+        font-size: 11px;
+    }
+
+
+    .seccion6 h3 {
+        padding-bottom: 10px;
+        font-size: 10px;
+    }
+
+    .seccion6 img {
+        width: 10px;
+        height: 10px;
+    }
+
+    .seccion6 p {
+        font-size: 6px;
+    }
+
+    
+}
+
+@media(max-width: 480px){
+
+    .contenedor1 img {
+        width: 40%;
+    }
+
+    header a {
+        padding: 11px 3px;
+        font-size: 9px;
+    }
+
+    .contenedor2 h1 {
+        font-size: 21px;
+        padding-bottom: 12px;
+    }
+
+    .contenedor2 p {
+        font-size: 10px;
+    }
+
+    .contenedor2 button {
+        font-size: 7px;
+    }
+
+    .seccion1 {
+        gap: 28px 27px;
+    }
+
+    .seccion1 img {
+        width: 31%;
+        height: 22%;
+    }
+
+    .seccion1 h3{
+        font-size: 9px;
+        padding-bottom: 9px;
+    }
+
+    .seccion1 p {
+        font-size: 7px;
+    }
+
+    .galeria {
+        height: 35vh;
+    }
+
+    .Equipo {
+        gap: 12px;
+    }
+    .tarjecta p {
+        font-size: 6px;
+    }
+
+    .redes img {
+        width: 4px;
+        height: 6px;
+        
+    }
+
+    .derecha h2 {
+        font-size: 8px;
+        margin-top: 19px;
+    }
+
+    .derecha p {
+        font-size: 5px;
+    }
+
+    .punto {
+        width: 4px;
+        height: 4px;
+    }
+
+    .Descarga h3 {
+        font-size: 0.7rem;
+    }
+
+    .Descarga h5 {
+        font-size: 8px;
+    }
+
+    .Descarga button {
+        padding: 13px 41px;
+    }
+
+    .seccion6 img {
+        width: 7px;
+        height: 7px;
+    }
+    
+    footer {
+        font-size: 0.5rem;
+    }
+}
+
+
+
+
